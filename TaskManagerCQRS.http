@@ -1,0 +1,6 @@
+@TaskManagerCQRS_HostAddress = http://localhost:5279
+
+GET {{TaskManagerCQRS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
